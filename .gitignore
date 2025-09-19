@@ -1,0 +1,15 @@
+# Ignore WordPress core files (optional, but recommended)
+/wp-admin/
+/wp-includes/
+
+# Ignore sensitive configuration file
+/wp-config.php
+
+# Ignore user uploaded media files
+/wp-content/uploads/
+
+# Ignore common cache and log files
+/.idea/
+.DS_Store
+*.log
+*.sql
